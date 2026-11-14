@@ -26,6 +26,9 @@
     "nodemailer": "^10.0.1"
   },
   "overrides": {
-    "qs": "^6.16.0"
+    "qs": "^6.16.1",
+    "filelist": {
+      "minimatch": "^11.0.1"
+    }
   }
 }
